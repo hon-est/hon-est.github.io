@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HON-EST세상</title>
+<style>
+  body{margin:0;background:#111;color:#eee;font-family:system-ui,sans-serif}
+  header{padding:24px 16px;text-align:center}
+  h1{margin:0;font-size:28px}
+  .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;padding:16px;max-width:900px;margin:0 auto}
+  .card{display:block;background:#222;border-radius:14px;padding:18px;color:inherit;text-decoration:none}
+  .card:active{transform:scale(.97)}
+  .icon{font-size:48px}
+  .name{font-weight:700;font-size:18px;margin-top:8px}
+  .desc{font-size:13px;color:#aaa;margin-top:4px}
+</style>
+</head>
+<body>
+<header><h1>HON-EST 세상</h1><p>PC와 스마트폰에서 바로 플레이</p></header>
+<main class="list">
+  <!-- 게임을 업데이트하면 링크 끝 ?v= 숫자를 1 올리기 (휴대폰이 예전 파일을 쓰지 않게) -->
+  <a class="card" href="games/tower-defense/?v=14">
+    <div class="icon">🏰</div>
+    <div class="name">랜덤 타워 디펜스</div>
+    <div class="desc">타워를 소환·합성해 끝없는 스테이지에 도전하고 랭킹에 이름을 올려라</div>
+  </a>
+  <!-- 새 게임은 위의 <a>...</a> 덩어리를 복사해서 여기 붙여넣기 -->
+</main>
+</body>
+</html>
