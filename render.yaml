@@ -1,0 +1,15 @@
+# Render Blueprint — 괴수 vs 생존자 게임 서버
+# 저장소 맨 위에 render.yaml 로 복사됩니다. Render에서 New > Blueprint 로 이 저장소를 고르면 자동 설정됩니다.
+services:
+  - type: web
+    name: hon-est-monster-survivors
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: games/monster-survivors/server
+    buildCommand: echo "no build needed"
+    startCommand: python server.py
+    autoDeploy: true
+    buildFilter:
+      paths:
+        - games/monster-survivors/**
